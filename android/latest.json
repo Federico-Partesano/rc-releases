@@ -1,0 +1,15 @@
+{
+ "app": "android",
+ "commit": "17a92266eb66c2411d44bea877e3f5f306b70112",
+ "files": {
+  "universal": {
+   "name": "rc-android-universal.apk",
+   "sha256": "3183b549fd9022668d7c7bf31f4dce3b1edc1106d2bf3816756401b2442b8e6b",
+   "size": 27055662,
+   "url": "https://github.com/Federico-Partesano/rc-releases/releases/download/android-v0.2.0/rc-android-universal.apk"
+  }
+ },
+ "published": "2026-12-11T10:32:01Z",
+ "tag": "android-v0.2.0",
+ "version": "0.2.0"
+}
