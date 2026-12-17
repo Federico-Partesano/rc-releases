@@ -1,33 +1,33 @@
 {
  "app": "desktop",
- "commit": "34d20e290055e1fa61c1d3028ab3ad687881ec40",
+ "commit": "143c401dcc25f83dc30c441e0c84080332d168fc",
  "files": {
   "linux-aarch64": {
    "name": "rc-desktop-linux-aarch64.tar.gz",
-   "sha256": "1f6aa505f728085bb07d96a274657bed59b0ba5e4e7a2e9d8fe6cb248c1e0ad2",
-   "size": 35752287,
-   "url": "https://github.com/Federico-Partesano/rc-releases/releases/download/desktop-v0.1.21/rc-desktop-linux-aarch64.tar.gz"
+   "sha256": "53967f2221306141a57c9f3c692be3e1c0b55a7fc2f205c1a0ddabf8190fa1e1",
+   "size": 35751511,
+   "url": "https://github.com/Federico-Partesano/rc-releases/releases/download/desktop-v0.1.22/rc-desktop-linux-aarch64.tar.gz"
   },
   "linux-x86_64": {
    "name": "rc-desktop-linux-x86_64.tar.gz",
-   "sha256": "73cd26b288648d9532034b877769a2b255f994bafdcce7c769f85e6120e92d75",
-   "size": 34516334,
-   "url": "https://github.com/Federico-Partesano/rc-releases/releases/download/desktop-v0.1.21/rc-desktop-linux-x86_64.tar.gz"
+   "sha256": "a979ff815a9cf76e2556aafc04ed67f783ea50bf0621ce2412e0abeb5544c4c4",
+   "size": 34514475,
+   "url": "https://github.com/Federico-Partesano/rc-releases/releases/download/desktop-v0.1.22/rc-desktop-linux-x86_64.tar.gz"
   },
   "macos-aarch64": {
    "name": "rc-desktop-macos-aarch64.tar.gz",
-   "sha256": "d2817094cacbd8a945d42173598b617b4bba64bd874b4e83399255e9e28ca73a",
-   "size": 24805806,
-   "url": "https://github.com/Federico-Partesano/rc-releases/releases/download/desktop-v0.1.21/rc-desktop-macos-aarch64.tar.gz"
+   "sha256": "dfd03e7fdb798ffcc6ec03bd7a8381511ef65c6e2a5ac6005e8d47983d19e027",
+   "size": 24805085,
+   "url": "https://github.com/Federico-Partesano/rc-releases/releases/download/desktop-v0.1.22/rc-desktop-macos-aarch64.tar.gz"
   },
   "windows-x86_64": {
    "name": "rc-desktop-windows-x86_64.tar.gz",
-   "sha256": "8c55c07315bf4602e1908e74123539e1d8ce8c443e8b3a4f20115c86b9018624",
-   "size": 24330556,
-   "url": "https://github.com/Federico-Partesano/rc-releases/releases/download/desktop-v0.1.21/rc-desktop-windows-x86_64.tar.gz"
+   "sha256": "f5e197b9492a35d1995798ff8e6c054e6b6f07e236d5c37e6fd6c10da0f44b3d",
+   "size": 24327405,
+   "url": "https://github.com/Federico-Partesano/rc-releases/releases/download/desktop-v0.1.22/rc-desktop-windows-x86_64.tar.gz"
   }
  },
- "published": "2026-12-17T09:12:53Z",
- "tag": "desktop-v0.1.21",
- "version": "0.1.21"
+ "published": "2026-12-17T10:19:48Z",
+ "tag": "desktop-v0.1.22",
+ "version": "0.1.22"
 }
