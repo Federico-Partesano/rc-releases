@@ -1,0 +1,54 @@
+{
+ "version": "1.0.129",
+ "percent": 10,
+ "artifacts": {
+  "core-darwin-amd64": {
+   "sha256": "3c3246dc2328abbbbe3479cae0ddc76799a1a29ef89bcde96068f602ac9dd418"
+  },
+  "core-darwin-arm64": {
+   "sha256": "87b9733ae025641348daf9d0b6a03a1a7e4797fc7ba94be63a2193cb67912624"
+  },
+  "core-linux-amd64": {
+   "sha256": "2af590dbc748e81d367c5451cb5f90484370d2ca86b54d1e9c528d4e3131a519"
+  },
+  "core-linux-arm64": {
+   "sha256": "a0d5bc1c680aff441fbc9efcd715820e223d952d928239798ed456f542e9fb55"
+  },
+  "darwin-amd64": {
+   "sha256": "b2823025ec3dfb7481556d08c680e6fccf2289c68ea43b0ca9ea52d1fe770121"
+  },
+  "darwin-arm64": {
+   "sha256": "24802db350cdd1ab0150fc7749041cd5b6e57e129fa938c5e3e6c03676f4f096"
+  },
+  "linux-amd64": {
+   "sha256": "9dac5fdd0e0967662cb498851f58f6f8761a9e3c730ddc6c1a4ba18340660e23"
+  },
+  "linux-arm64": {
+   "sha256": "0e83c5198c82e7dc0b1d549cf43ef2ce5195ce57427a7f3a0aa72f5f74eb66f4"
+  },
+  "rs-darwin-amd64": {
+   "sha256": "543de71ce4649c6a38839f5e1ea03751d8f1f03c4d3e2bd2c814be7dc76cec62"
+  },
+  "rs-darwin-arm64": {
+   "sha256": "01e54f95e01077519b98cb4ab3d886d501288c3537748e84e2509529697d146a"
+  },
+  "rs-linux-amd64": {
+   "sha256": "8baf54fef11ea91a62cfd58a3ed168c1e5021d5f86a6ca0c79c40d92ca8c293c"
+  },
+  "rs-linux-arm64": {
+   "sha256": "9295d5d611d57f61c10a0f37c6cbb575438526587971e54eb5b9229189ef7978"
+  },
+  "tui-darwin-amd64": {
+   "sha256": "f017747a33b6f6e2f3da0746cebe172b9f6d952f1608a7375c1c8d94556a333f"
+  },
+  "tui-darwin-arm64": {
+   "sha256": "7c6561ae1ad3894ff307d2dcf300be33f139374ec93ed00678e8e1c3bd370cc0"
+  },
+  "tui-linux-amd64": {
+   "sha256": "6bf392f5a9450a131fe38089aa4e5594f358d43dd685377f9f0bf734db38303f"
+  },
+  "tui-linux-arm64": {
+   "sha256": "6795255fa0a5de2a12e0aad0f56681f690c1b1e77a1d95b89afae235372674f7"
+  }
+ }
+}
