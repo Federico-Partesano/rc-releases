@@ -1,12 +1,12 @@
 {
- "version": "1.0.133",
+ "version": "1.0.134",
  "percent": 10,
  "artifacts": {
   "core-darwin-amd64": {
-   "sha256": "492faa978988628f6987eb15ea2b0f70257167796bf5ebb40de10c29442d8780"
+   "sha256": "2e71ffa7d52f8bcd47ff29b6d97a6d96dd2dacf3bdc36651142b94a52695ece9"
   },
   "core-darwin-arm64": {
-   "sha256": "64c05f302138b7d7bf85884d9e0adf4405ae6894b8cd00162423b04871709b29"
+   "sha256": "9d83bd7662992e05d2d21ab5e7296c8eecafbdd7c562106325a8ea7d99028fcc"
   },
   "core-linux-amd64": {
    "sha256": "2af590dbc748e81d367c5451cb5f90484370d2ca86b54d1e9c528d4e3131a519"
@@ -15,34 +15,34 @@
    "sha256": "a0d5bc1c680aff441fbc9efcd715820e223d952d928239798ed456f542e9fb55"
   },
   "darwin-amd64": {
-   "sha256": "5422843f9ab645c9fff3ad82bb6c1fbbf7b0b1143850a5b304c4ef9c898d846d"
+   "sha256": "8d3acb07fcb2fa1e04bcfe019162f21a919f03bbf3301780a4642a359397ea7b"
   },
   "darwin-arm64": {
-   "sha256": "e7c3c3451db561457aba9fbabac72a91ac54f7ccfd1a2fd3fdc283a25aaa90a8"
+   "sha256": "069751927dd51882d64190aa0c04a9ca651e38250f371d13856f08076171696e"
   },
   "linux-amd64": {
-   "sha256": "f6699180d31bf59b50ac6785d8082e7b76d25a69e0579dbcd0f0993e17b02fc2"
+   "sha256": "018d5c3f9f0fb33333f7b39fbea121d631f59a6ccb3256e39a5f042456ec6189"
   },
   "linux-arm64": {
-   "sha256": "80f0ded0ce69991c3b1662efc059750c617f00557bf94186034995b4721846cb"
+   "sha256": "a9abbd1d4e2ad9cbea97b7c7b3fb26f2b21e126c4713de7d7de91ba754a7660d"
   },
   "rs-darwin-amd64": {
-   "sha256": "3dde56674a8b2a7c3811cba881711dda0fc0d17e30ba9e1c067dbdc476c1fe40"
+   "sha256": "f10e3591a67698f5880911f6e432342c271c438ad086ba17e50466595d9e0be3"
   },
   "rs-darwin-arm64": {
-   "sha256": "6be317155f297a7c7ca363d7300b90b0992f9c705b3b0b004a41115342466c75"
+   "sha256": "c3da2bd8da53c1900d937fafce6dcd255a6747f4358e505c7d0b4c2d72bc680e"
   },
   "rs-linux-amd64": {
-   "sha256": "6618fe77aed42c9da47af192f03572d6fe3d714699a5bd6940d9bc5e2c47a2b7"
+   "sha256": "703539faff9511bd2ed1b2f3216acba88ee343bd6f21644f45b30a60bceb1500"
   },
   "rs-linux-arm64": {
-   "sha256": "f542798b433cd8672f872e044740f0c1fd982099d47522aa1d74ae119c54ae9d"
+   "sha256": "abef91f6cb589f3008da5b4887364fbeedfff0eee06d9d77ab5b6b998c3b08e8"
   },
   "tui-darwin-amd64": {
-   "sha256": "c0b91c1641d24b1728c2b0cc5f2df73f107115b1ed501d8fbe584318a1af9a69"
+   "sha256": "6b0ae4ef2dd793a4c189bea7ecaa7a74425a831f5ee71f36b0149de3902a8c7a"
   },
   "tui-darwin-arm64": {
-   "sha256": "035f2321b99be48ef7b17266df446960dc40fa442d8fae0b578f89c1e265bb56"
+   "sha256": "161c10f9c5cefbc27a2bdaab3c35fa7b4c4db7c06682e1996f3e32284fa8eee6"
   },
   "tui-linux-amd64": {
    "sha256": "6bf392f5a9450a131fe38089aa4e5594f358d43dd685377f9f0bf734db38303f"
